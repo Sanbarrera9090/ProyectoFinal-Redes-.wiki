@@ -67,4 +67,12 @@ Un mensaje fue enviado desde el servidor "Campus" a cualquier computadora conect
 ![images](https://user-images.githubusercontent.com/78422799/198938196-7d217bd1-00cd-4d9a-9e9f-f8d8399b4fd3.jpeg)
 
 
+# Simulación del flujo de datos
+
+![Captura de pantalla 2022-10-31 071652](https://user-images.githubusercontent.com/98998448/199005938-9ec1b018-7849-410c-bef7-95026d359495.png)
+
+![image](https://user-images.githubusercontent.com/98998448/199006319-1d19585d-ec32-465e-991d-346e9672687b.png)
+
+![Captura de pantalla 2022-10-31 071946](https://user-images.githubusercontent.com/98998448/199006400-66710f88-1eeb-487c-ba66-f5903ea8c81c.png)
+
 
