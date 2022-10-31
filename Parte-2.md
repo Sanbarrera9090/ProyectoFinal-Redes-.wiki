@@ -12,6 +12,7 @@ VLANS
 ***
 
 Comunicación entre diferentes VLANS
+
 Se hicieron dos pruebas. La primera con las mismas VLANs, y la segunda con diferentes. Ambas fueron exitosas. 
 
 ![WhatsApp Image 2022-10-30 at 23 39 07](https://user-images.githubusercontent.com/78422799/198932640-951aaa59-0708-4681-a1f3-1d77c86111ff.jpeg)
