@@ -5,13 +5,13 @@ En el desarrollo de este proyecto se realizo la configuracion basica de los Swit
 
 ***
 
-VLANS
+# VLANS
 
 ![WhatsApp Image 2022-10-30 at 23 32 21](https://user-images.githubusercontent.com/78422799/198931591-cdbae930-7df8-4560-b98f-d04217e33955.jpeg)
 ![WhatsApp Image 2022-10-30 at 23 33 04](https://user-images.githubusercontent.com/78422799/198931879-de1874a9-781b-4c5f-8d04-bb02ba625914.jpeg)
 ***
 
-**Comunicación entre diferentes VLANS
+# Comunicación entre diferentes VLANS
 
 Se hicieron dos pruebas: La primera con las mismas VLANs, y la segunda con diferentes. Ambas fueron exitosas. 
 
@@ -19,29 +19,29 @@ Se hicieron dos pruebas: La primera con las mismas VLANs, y la segunda con difer
 
 ***
 
-Funcionamiento del servidor DHCP "Campus"
+# Funcionamiento del servidor DHCP "Campus"
 
 ![WhatsApp Image 2022-10-30 at 23 50 50](https://user-images.githubusercontent.com/78422799/198933856-9083b4f4-87e1-4158-907b-b7c7c459388e.jpeg)
 
 Un mensaje fue enviado desde el servidor "Campus" a cualquier computadora conectada al mismo y fue exitoso.
 ***
 
-Homegateway
+# Homegateway
 
 
 ***
 
-Dispositivo IoT
+# Dispositivo IoT
 
 
 ***
 
-Configuracion Cloud
+# Configuración Cloud
 
 
 ***
 
-Servidores
+# Servidores
 
 ![WhatsApp Image 2022-10-31 at 00 08 55](https://user-images.githubusercontent.com/78422799/198935996-6a6f4e16-6d19-4e71-9927-b5b5860aa9cc.jpeg)
 
