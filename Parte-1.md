@@ -18,8 +18,16 @@
 
 * Los Switches se configuraron con las diferentes VLAN's teniendo en cuenta la tabla guia junto con el protocolo trunking. 
 
+![WhatsApp Image 2022-10-31 at 00 35 11](https://user-images.githubusercontent.com/78422799/198938723-d311c9e1-6fdd-470c-b18a-3e28b82eb4a3.jpeg)
 
-* Configuramos el router creando subinterfaces para cada VLAN aplicandole una Gateway correspondiente a su subneteo.
+
+
+* Configuramos el router creando subinterfaces para cada VLAN aplicándole una Gateway correspondiente a su subneteo.
+
+![WhatsApp Image 2022-10-31 at 00 34 09](https://user-images.githubusercontent.com/78422799/198938578-ef4424e8-6c41-4320-81c3-4087e735e015.jpeg)
+
+*Se utilizó como base el lab pasado*
+
 
 * Se configuro la red "Servidores" iniciando con el Subneteo para 30 clientes utilizando la IP inicial y se realizo la correspondiente conexion utilizando cableado tipo UTP.
 
