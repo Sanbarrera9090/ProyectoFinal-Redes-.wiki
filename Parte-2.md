@@ -11,7 +11,7 @@ VLANS
 ![WhatsApp Image 2022-10-30 at 23 33 04](https://user-images.githubusercontent.com/78422799/198931879-de1874a9-781b-4c5f-8d04-bb02ba625914.jpeg)
 ***
 
-Comunicación entre diferentes VLANS
+**Comunicación entre diferentes VLANS
 
 Se hicieron dos pruebas: La primera con las mismas VLANs, y la segunda con diferentes. Ambas fueron exitosas. 
 
