@@ -16,6 +16,10 @@
 
 * Se realizo el subneteo para los clientes que se requerian (254) por medio de VLAN basada en la IP dada.
 
+![WhatsApp Image 2022-10-31 at 00 34 09](https://user-images.githubusercontent.com/78422799/198938578-ef4424e8-6c41-4320-81c3-4087e735e015.jpeg)
+
+*Se utilizó como base el lab pasado*
+
 * Los Switches se configuraron con las diferentes VLAN's teniendo en cuenta la tabla guia junto con el protocolo trunking. 
 
 ![WhatsApp Image 2022-10-31 at 00 35 11](https://user-images.githubusercontent.com/78422799/198938723-d311c9e1-6fdd-470c-b18a-3e28b82eb4a3.jpeg)
@@ -26,9 +30,10 @@
 
 * Configuramos el router creando subinterfaces para cada VLAN aplicándole una Gateway correspondiente a su subneteo.
 
-![WhatsApp Image 2022-10-31 at 00 34 09](https://user-images.githubusercontent.com/78422799/198938578-ef4424e8-6c41-4320-81c3-4087e735e015.jpeg)
+![WhatsApp Image 2022-10-31 at 00 37 27](https://user-images.githubusercontent.com/78422799/198939096-538eeb40-08de-4183-976e-1a0e59de7af2.jpeg)
 
-*Se utilizó como base el lab pasado*
+
+![WhatsApp Image 2022-10-31 at 00 37 41](https://user-images.githubusercontent.com/78422799/198939106-0c38421a-a6b9-4129-be43-b5f1a83756d1.jpeg)
 
 
 * Se configuro la red "Servidores" iniciando con el Subneteo para 30 clientes utilizando la IP inicial y se realizo la correspondiente conexion utilizando cableado tipo UTP.
