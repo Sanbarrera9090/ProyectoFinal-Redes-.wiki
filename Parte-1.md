@@ -36,5 +36,10 @@
 ![WhatsApp Image 2022-10-31 at 00 37 41](https://user-images.githubusercontent.com/78422799/198939106-0c38421a-a6b9-4129-be43-b5f1a83756d1.jpeg)
 
 
-* Se configuro la red "Servidores" iniciando con el Subneteo para 30 clientes utilizando la IP inicial y se realizo la correspondiente conexion utilizando cableado tipo UTP.
+* Se configuro la red "Servidores" iniciando con el Subneteo para 30 clientes utilizando la IP inicial y se realizo la correspondiente conexión utilizando cableado tipo UTP.
+
+\
+![images-2](https://user-images.githubusercontent.com/78422799/198939242-b1e0f76e-753c-4c3c-8faf-e6d6ad467ba3.jpeg)
+
+
 
