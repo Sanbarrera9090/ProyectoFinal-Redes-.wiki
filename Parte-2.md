@@ -49,10 +49,11 @@ Un mensaje fue enviado desde el servidor "Campus" a cualquier computadora conect
 
 
 ![WhatsApp Image 2022-10-31 at 00 09 37](https://user-images.githubusercontent.com/78422799/198936578-b961938b-d344-4a62-af5f-e86b1a645657.jpeg)
-(HTML del servidor)
+
 
 ![WhatsApp Image 2022-10-31 at 00 24 40](https://user-images.githubusercontent.com/78422799/198937463-2107d0f5-4cdb-4d06-8ebb-e40fc523e227.jpeg)
 
+(HTML del servidor)
 
 
 
