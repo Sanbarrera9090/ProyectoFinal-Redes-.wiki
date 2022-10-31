@@ -13,6 +13,7 @@
 
 
 
+
 * Se realizo el subneteo para los clientes que se requerian (254) por medio de VLAN basada en la IP dada.
 
 * Los Switches se configuraron con las diferentes VLAN's teniendo en cuenta la tabla guia junto con el protocolo trunking. 
