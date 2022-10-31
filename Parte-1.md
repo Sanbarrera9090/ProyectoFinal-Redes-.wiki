@@ -20,6 +20,8 @@
 
 ![WhatsApp Image 2022-10-31 at 00 35 11](https://user-images.githubusercontent.com/78422799/198938723-d311c9e1-6fdd-470c-b18a-3e28b82eb4a3.jpeg)
 
+![WhatsApp Image 2022-10-31 at 00 36 27](https://user-images.githubusercontent.com/78422799/198938907-69e5730a-111e-43a7-af82-387566949a4d.jpeg)
+
 
 
 * Configuramos el router creando subinterfaces para cada VLAN aplicándole una Gateway correspondiente a su subneteo.
