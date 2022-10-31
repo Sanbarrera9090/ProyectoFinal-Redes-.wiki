@@ -28,6 +28,8 @@ Un mensaje fue enviado desde el servidor "Campus" a cualquier computadora conect
 
 # Homegateway
 
+![WhatsApp Image 2022-10-31 at 00 30 05](https://user-images.githubusercontent.com/78422799/198938039-bfba6ad2-7b9f-4dfe-b38d-bc2cf426ffb9.jpeg)
+
 
 ***
 
@@ -40,6 +42,9 @@ Un mensaje fue enviado desde el servidor "Campus" a cualquier computadora conect
 ***
 
 # Configuración Cloud
+
+![FB_IMG_1623520679059](https://user-images.githubusercontent.com/78422799/198938142-1721d7c4-20e8-4060-acce-b8eb448e6b37.jpg)
+
 
 
 ***
@@ -58,6 +63,8 @@ Un mensaje fue enviado desde el servidor "Campus" a cualquier computadora conect
 
 (HTML del servidor)
 
+
+![images](https://user-images.githubusercontent.com/78422799/198938196-7d217bd1-00cd-4d9a-9e9f-f8d8399b4fd3.jpeg)
 
 
 
