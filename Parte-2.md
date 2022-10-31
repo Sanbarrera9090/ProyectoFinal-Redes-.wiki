@@ -21,7 +21,9 @@ Se hicieron dos pruebas: La primera con las mismas VLANs, y la segunda con difer
 
 Funcionamiento del servidor DHCP "Campus"
 
+![WhatsApp Image 2022-10-30 at 23 50 50](https://user-images.githubusercontent.com/78422799/198933856-9083b4f4-87e1-4158-907b-b7c7c459388e.jpeg)
 
+Un mensaje fue enviado desde el servidor "Campus" a cualquier computadora conectada al mismo y fue exitoso.
 ***
 
 Homegateway
