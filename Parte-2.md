@@ -43,3 +43,7 @@ Configuracion Cloud
 
 Servidores
 
+![WhatsApp Image 2022-10-31 at 00 08 55](https://user-images.githubusercontent.com/78422799/198935996-6a6f4e16-6d19-4e71-9927-b5b5860aa9cc.jpeg)
+
+(Derecha: servidor DNS. Izquierda: Servidor web)
+
