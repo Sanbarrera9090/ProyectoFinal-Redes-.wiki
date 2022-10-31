@@ -33,6 +33,9 @@ Un mensaje fue enviado desde el servidor "Campus" a cualquier computadora conect
 
 # Dispositivo IoT
 
+![WhatsApp Image 2022-10-31 at 00 16 14](https://user-images.githubusercontent.com/78422799/198937877-2e139c1d-1d58-4b7d-bee9-1aadd9e4a9ab.jpeg)
+
+![WhatsApp Image 2022-10-31 at 00 18 36 (1)](https://user-images.githubusercontent.com/78422799/198937884-240bcaa7-6143-4104-91d5-13608b2671cf.jpeg)
 
 ***
 
