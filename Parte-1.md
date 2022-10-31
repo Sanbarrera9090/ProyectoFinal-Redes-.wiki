@@ -5,6 +5,13 @@
 
 ![WhatsApp Image 2022-10-30 at 23 40 51](https://user-images.githubusercontent.com/78422799/198932749-d41ccd1a-223b-4f22-8c45-2d988abc3588.jpeg)
 
+![WhatsApp Image 2022-10-30 at 23 42 11](https://user-images.githubusercontent.com/78422799/198933707-e764ec6d-6151-4c3f-9465-0aaee50adb25.jpeg)
+
+![WhatsApp Image 2022-10-30 at 23 42 32](https://user-images.githubusercontent.com/78422799/198933714-b80b64a2-ab09-4cd3-83d0-cd07445c1ce0.jpeg)
+
+![WhatsApp Image 2022-10-30 at 23 42 55](https://user-images.githubusercontent.com/78422799/198933761-904df3ce-d196-48a0-b875-cc887f6205de.jpeg)
+
+
 
 * Se realizo el subneteo para los clientes que se requerian (254) por medio de VLAN basada en la IP dada.
 
